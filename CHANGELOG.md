@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.4.0](https://github.com/sassdavid/relgap-action/compare/v1.3.1...v1.4.0) (2026-12-01)
+
+
+### Features
+
+* **deps:** update dependency sassdavid/relgap to v0.14.0 ([#42](https://github.com/sassdavid/relgap-action/issues/42)) ([f02497a](https://github.com/sassdavid/relgap-action/commit/f02497a503281cc54f87cca05aeda6d0379656f4))
+
+
+### Bug Fixes
+
+* **deps:** update dependency sassdavid/relgap to v0.14.1 ([#53](https://github.com/sassdavid/relgap-action/issues/53)) ([1fc3599](https://github.com/sassdavid/relgap-action/commit/1fc35992f31a5ae8034930e04c01269d74bb9653))
+* retry release downloads that GitHub answers with status 618 ([#49](https://github.com/sassdavid/relgap-action/issues/49)) ([410fdbe](https://github.com/sassdavid/relgap-action/commit/410fdbeba8e7c2a244f922bdc567042bdfd602bb))
+
 ## [1.3.1](https://github.com/sassdavid/relgap-action/compare/v1.3.0...v1.3.1) (2026-11-24)
 
 
