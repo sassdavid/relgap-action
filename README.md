@@ -18,7 +18,7 @@ newest 1.x release and has no release of its own.
 ```yaml
 steps:
   - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-  - uses: sassdavid/relgap-action@72f0b2c5c6db2930ef7d3410e4700eeec60595e8 # v1.3.1
+  - uses: sassdavid/relgap-action@ffb432570df179f163a1bba09e3626bc60e0f28c # v1.4.0
   - run: relgap outdated
 ```
 
@@ -48,7 +48,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: sassdavid/relgap-action@72f0b2c5c6db2930ef7d3410e4700eeec60595e8 # v1.3.1
+      - uses: sassdavid/relgap-action@ffb432570df179f163a1bba09e3626bc60e0f28c # v1.4.0
         with:
           mode: report
           fail-on: eol, vuln
@@ -68,7 +68,7 @@ which the default pin in `scripts/tool.env` meets. Unlike `outdated` and `drift`
 `fail-on` (`vuln`, `unchecked`, `kev`) to change them, or narrow `vuln` in `args`:
 
 ```yaml
-      - uses: sassdavid/relgap-action@72f0b2c5c6db2930ef7d3410e4700eeec60595e8 # v1.3.1
+      - uses: sassdavid/relgap-action@ffb432570df179f163a1bba09e3626bc60e0f28c # v1.4.0
         with:
           mode: report
           command: audit
@@ -80,7 +80,7 @@ which the default pin in `scripts/tool.env` meets. Unlike `outdated` and `drift`
 To report the findings without failing the step, turn the gate off with an empty `--fail-on`:
 
 ```yaml
-      - uses: sassdavid/relgap-action@72f0b2c5c6db2930ef7d3410e4700eeec60595e8 # v1.3.1
+      - uses: sassdavid/relgap-action@ffb432570df179f163a1bba09e3626bc60e0f28c # v1.4.0
         with:
           mode: report
           command: audit
@@ -119,7 +119,7 @@ jobs:
         with:
           fetch-depth: 0 # relgap reads the pins at the base commit
           persist-credentials: false
-      - uses: sassdavid/relgap-action@72f0b2c5c6db2930ef7d3410e4700eeec60595e8 # v1.3.1
+      - uses: sassdavid/relgap-action@ffb432570df179f163a1bba09e3626bc60e0f28c # v1.4.0
         with:
           mode: comment
           fail-on: breaking
