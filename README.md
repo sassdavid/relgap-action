@@ -178,7 +178,7 @@ check that `verify` names. There is no option to skip verification.
 ## Development
 
 ```sh
-mise run check          # jactionlint, shellcheck, prose lint, install tests (network and gh), run tests
+mise run check          # arbitre, shellcheck, prose lint, install tests (network and gh), run tests
 mise run sibling:diff   # compare the files shared with tfcensus-action and relgap
 ```
 
