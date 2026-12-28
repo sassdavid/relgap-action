@@ -3,7 +3,7 @@
 [tools]
 go = "1.27.5"
 "go:github.com/sassdavid/relgap/scripts/proselint" = "v0.14.2"
-arbitre = "3.0.0"
+arbitre = "v3.1.0"
 
 [tasks.check]
 description = "Lint and the tests: the single verification command"
